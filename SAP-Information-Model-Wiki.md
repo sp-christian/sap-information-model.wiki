@@ -1,0 +1,3 @@
+This wiki explains the entities depicted in the SAP Information Model visualization.
+
+See subfolders for terms ...
